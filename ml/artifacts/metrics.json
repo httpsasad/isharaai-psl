@@ -1,0 +1,314 @@
+{
+  "model": "isharaai_alphabet",
+  "dataset": {
+    "name": "Dataset of Pakistan Sign Language (Urdu alphabet hand configurations), Imran et al.",
+    "source_url": "https://data.mendeley.com/datasets/y9svrbh27n/1",
+    "doi": "10.17632/y9svrbh27n.1",
+    "licence": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "paper": "Imran et al., Data in Brief 36 (2021) 107021, doi:10.1016/j.dib.2021.107021",
+    "type": "real images (webcam captures of PSL Urdu-alphabet hand configurations); NOT synthetic",
+    "num_classes": 37,
+    "num_images_total": 1489,
+    "data_cleaning": "1,509 image files in the archive; 20 exact-duplicate files in the Aliph class removed before splitting (1,489 unique images used), so duplicates cannot leak across splits.",
+    "images_per_class": {
+      "aliph": 19,
+      "bay": 40,
+      "pay": 40,
+      "tay": 50,
+      "tey": 50,
+      "thay": 50,
+      "jeem": 40,
+      "chay": 40,
+      "hey": 40,
+      "khay": 40,
+      "daal": 40,
+      "ddaal": 40,
+      "dhaal": 40,
+      "ray": 40,
+      "rray": 40,
+      "zay": 40,
+      "djay": 40,
+      "seen": 40,
+      "sheen": 40,
+      "suaad": 40,
+      "dhuaad": 40,
+      "toayn": 40,
+      "zoayn": 40,
+      "ain": 40,
+      "ghain": 40,
+      "fay": 40,
+      "quaaf": 40,
+      "kaaf": 40,
+      "gaaf": 40,
+      "laam": 40,
+      "meem": 40,
+      "noon": 40,
+      "vao": 40,
+      "hay": 40,
+      "hamza": 40,
+      "chhoti-yeh": 40,
+      "bari-yeh": 40
+    }
+  },
+  "split": {
+    "method": "stratified by class, seeded shuffle (seed=42), 70% train / 15% val / 15% test",
+    "train": 1039,
+    "val": 225,
+    "test": 225,
+    "signer_independent": false,
+    "signer_note": "No signer metadata is provided with this dataset, so a signer-independent split is not possible; the same signers/recording conditions may appear in train and test."
+  },
+  "checkpoint_epoch": 57,
+  "best_val_accuracy": 0.9911111111111112,
+  "test": {
+    "accuracy": 0.9955555555555555,
+    "macro_precision": 0.9961389961389963,
+    "macro_recall": 0.9954954954954955,
+    "macro_f1": 0.9954639954639954,
+    "num_samples": 225,
+    "per_class": {
+      "aliph": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3
+      },
+      "bay": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "pay": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "tay": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      "tey": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      "thay": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      "jeem": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "chay": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1": 0.9230769230769231,
+        "support": 6
+      },
+      "hey": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091,
+        "support": 6
+      },
+      "khay": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "daal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "ddaal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "dhaal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "ray": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "rray": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "zay": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "djay": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "seen": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "sheen": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "suaad": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "dhuaad": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "toayn": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "zoayn": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "ain": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "ghain": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "fay": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "quaaf": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "kaaf": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "gaaf": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "laam": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "meem": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "noon": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "vao": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "hay": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "hamza": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "chhoti-yeh": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "bari-yeh": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      }
+    }
+  },
+  "onnx_verification": {
+    "onnx_input_shape": [
+      "batch",
+      3,
+      96,
+      96
+    ],
+    "onnx_output_shape": [
+      1,
+      37
+    ],
+    "argmax_match": true,
+    "max_abs_logit_diff": 1.5497207641601562e-06
+  },
+  "honest_limits": [
+    "Small dataset (~40 images/class, 37 classes); held-out accuracy has wide confidence intervals per class.",
+    "Not signer-independent (no signer metadata): real-world accuracy on unseen signers, cameras, lighting and backgrounds will very likely be lower.",
+    "Static alphabet only: this model does not recognise dynamic/word-level PSL signs.",
+    "Trained from scratch (no ImageNet pretraining); a pretrained backbone would likely improve generalisation."
+  ]
+}

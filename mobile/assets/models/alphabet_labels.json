@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "letter-alif",
+    "english": "Alif",
+    "urdu": "ا",
+    "roman_urdu": "Alif"
+  },
+  {
+    "slug": "letter-bay",
+    "english": "Bay",
+    "urdu": "ب",
+    "roman_urdu": "Bay"
+  },
+  {
+    "slug": "letter-pay",
+    "english": "Pay",
+    "urdu": "پ",
+    "roman_urdu": "Pay"
+  },
+  {
+    "slug": "letter-tay",
+    "english": "Tay",
+    "urdu": "ت",
+    "roman_urdu": "Tay"
+  },
+  {
+    "slug": "letter-ttay",
+    "english": "Ṭay",
+    "urdu": "ٹ",
+    "roman_urdu": "Ṭay"
+  },
+  {
+    "slug": "letter-say",
+    "english": "Say",
+    "urdu": "ث",
+    "roman_urdu": "Say"
+  },
+  {
+    "slug": "letter-jeem",
+    "english": "Jeem",
+    "urdu": "ج",
+    "roman_urdu": "Jeem"
+  },
+  {
+    "slug": "letter-chay",
+    "english": "Chay",
+    "urdu": "چ",
+    "roman_urdu": "Chay"
+  },
+  {
+    "slug": "letter-hay",
+    "english": "Hay",
+    "urdu": "ح",
+    "roman_urdu": "Hay"
+  },
+  {
+    "slug": "letter-khay",
+    "english": "Khay",
+    "urdu": "خ",
+    "roman_urdu": "Khay"
+  },
+  {
+    "slug": "letter-dal",
+    "english": "Dal",
+    "urdu": "د",
+    "roman_urdu": "Dal"
+  },
+  {
+    "slug": "letter-ddal",
+    "english": "Ḍal",
+    "urdu": "ڈ",
+    "roman_urdu": "Ḍal"
+  },
+  {
+    "slug": "letter-zal",
+    "english": "Zal",
+    "urdu": "ذ",
+    "roman_urdu": "Zal"
+  },
+  {
+    "slug": "letter-ray",
+    "english": "Ray",
+    "urdu": "ر",
+    "roman_urdu": "Ray"
+  },
+  {
+    "slug": "letter-rray",
+    "english": "Ṛay",
+    "urdu": "ڑ",
+    "roman_urdu": "Ṛay"
+  },
+  {
+    "slug": "letter-zay",
+    "english": "Zay",
+    "urdu": "ز",
+    "roman_urdu": "Zay"
+  },
+  {
+    "slug": "letter-zhay",
+    "english": "Zhay",
+    "urdu": "ژ",
+    "roman_urdu": "Zhay"
+  },
+  {
+    "slug": "letter-seen",
+    "english": "Seen",
+    "urdu": "س",
+    "roman_urdu": "Seen"
+  },
+  {
+    "slug": "letter-sheen",
+    "english": "Sheen",
+    "urdu": "ش",
+    "roman_urdu": "Sheen"
+  },
+  {
+    "slug": "letter-swad",
+    "english": "Swad",
+    "urdu": "ص",
+    "roman_urdu": "Swad"
+  },
+  {
+    "slug": "letter-zwad",
+    "english": "Zwad",
+    "urdu": "ض",
+    "roman_urdu": "Zwad"
+  },
+  {
+    "slug": "letter-toy",
+    "english": "Toy",
+    "urdu": "ط",
+    "roman_urdu": "Toy"
+  },
+  {
+    "slug": "letter-zoy",
+    "english": "Zoy",
+    "urdu": "ظ",
+    "roman_urdu": "Zoy"
+  },
+  {
+    "slug": "letter-ain",
+    "english": "Ain",
+    "urdu": "ع",
+    "roman_urdu": "Ain"
+  },
+  {
+    "slug": "letter-ghain",
+    "english": "Ghain",
+    "urdu": "غ",
+    "roman_urdu": "Ghain"
+  },
+  {
+    "slug": "letter-fay",
+    "english": "Fay",
+    "urdu": "ف",
+    "roman_urdu": "Fay"
+  },
+  {
+    "slug": "letter-qaf",
+    "english": "Qaf",
+    "urdu": "ق",
+    "roman_urdu": "Qaf"
+  },
+  {
+    "slug": "letter-kaf",
+    "english": "Kaf",
+    "urdu": "ک",
+    "roman_urdu": "Kaf"
+  },
+  {
+    "slug": "letter-gaf",
+    "english": "Gaf",
+    "urdu": "گ",
+    "roman_urdu": "Gaf"
+  },
+  {
+    "slug": "letter-lam",
+    "english": "Lam",
+    "urdu": "ل",
+    "roman_urdu": "Lam"
+  },
+  {
+    "slug": "letter-meem",
+    "english": "Meem",
+    "urdu": "م",
+    "roman_urdu": "Meem"
+  },
+  {
+    "slug": "letter-noon",
+    "english": "Noon",
+    "urdu": "ن",
+    "roman_urdu": "Noon"
+  },
+  {
+    "slug": "letter-wao",
+    "english": "Wao",
+    "urdu": "و",
+    "roman_urdu": "Wao"
+  },
+  {
+    "slug": "letter-hay-goal",
+    "english": "Gol Hay",
+    "urdu": "ہ",
+    "roman_urdu": "Gol Hay"
+  },
+  {
+    "slug": "letter-do-chashmi-hay",
+    "english": "Do Chashmi Hay",
+    "urdu": "ھ",
+    "roman_urdu": "Do Chashmi Hay"
+  },
+  {
+    "slug": "letter-hamza",
+    "english": "Hamza",
+    "urdu": "ء",
+    "roman_urdu": "Hamza"
+  },
+  {
+    "slug": "letter-yay",
+    "english": "Yay",
+    "urdu": "ی",
+    "roman_urdu": "Yay"
+  },
+  {
+    "slug": "letter-bari-yay",
+    "english": "Bari Yay",
+    "urdu": "ے",
+    "roman_urdu": "Bari Yay"
+  }
+]

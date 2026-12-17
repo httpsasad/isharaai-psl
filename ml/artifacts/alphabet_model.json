@@ -1,0 +1,232 @@
+{
+  "model": "isharaai_alphabet.onnx",
+  "task": "static Pakistan Sign Language Urdu-alphabet classification",
+  "architecture": "depthwise-separable CNN (from scratch)",
+  "input": {
+    "name": "input",
+    "shape": [
+      "batch",
+      3,
+      96,
+      96
+    ],
+    "dtype": "float32",
+    "color": "RGB",
+    "preprocessing": "resize to 96x96, scale pixels to [0,1], normalise with mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "output": {
+    "name": "logits",
+    "shape": [
+      "batch",
+      37
+    ],
+    "dtype": "float32",
+    "note": "raw logits; apply softmax for probabilities"
+  },
+  "labels": [
+    {
+      "slug": "aliph",
+      "roman": "Aliph",
+      "urdu": "ا"
+    },
+    {
+      "slug": "bay",
+      "roman": "Bay",
+      "urdu": "ب"
+    },
+    {
+      "slug": "pay",
+      "roman": "Pay",
+      "urdu": "پ"
+    },
+    {
+      "slug": "tay",
+      "roman": "Tay",
+      "urdu": "ت"
+    },
+    {
+      "slug": "tey",
+      "roman": "Tey",
+      "urdu": "ٹ"
+    },
+    {
+      "slug": "thay",
+      "roman": "Thay",
+      "urdu": "ث"
+    },
+    {
+      "slug": "jeem",
+      "roman": "Jeem",
+      "urdu": "ج"
+    },
+    {
+      "slug": "chay",
+      "roman": "Chay",
+      "urdu": "چ"
+    },
+    {
+      "slug": "hey",
+      "roman": "hey",
+      "urdu": "ح"
+    },
+    {
+      "slug": "khay",
+      "roman": "Khay",
+      "urdu": "خ"
+    },
+    {
+      "slug": "daal",
+      "roman": "Daal",
+      "urdu": "د"
+    },
+    {
+      "slug": "ddaal",
+      "roman": "Daal",
+      "urdu": "ڈ"
+    },
+    {
+      "slug": "dhaal",
+      "roman": "Dhaal",
+      "urdu": "ذ"
+    },
+    {
+      "slug": "ray",
+      "roman": "Ray",
+      "urdu": "ر"
+    },
+    {
+      "slug": "rray",
+      "roman": "aRay",
+      "urdu": "ڑ"
+    },
+    {
+      "slug": "zay",
+      "roman": "Zay",
+      "urdu": "ز"
+    },
+    {
+      "slug": "djay",
+      "roman": "Djay",
+      "urdu": "ژ"
+    },
+    {
+      "slug": "seen",
+      "roman": "Seen",
+      "urdu": "س"
+    },
+    {
+      "slug": "sheen",
+      "roman": "Sheen",
+      "urdu": "ش"
+    },
+    {
+      "slug": "suaad",
+      "roman": "Suaad",
+      "urdu": "ص"
+    },
+    {
+      "slug": "dhuaad",
+      "roman": "Dhuaad",
+      "urdu": "ض"
+    },
+    {
+      "slug": "toayn",
+      "roman": "Toay'n",
+      "urdu": "ط"
+    },
+    {
+      "slug": "zoayn",
+      "roman": "Zoay'n",
+      "urdu": "ظ"
+    },
+    {
+      "slug": "ain",
+      "roman": "Ain",
+      "urdu": "ع"
+    },
+    {
+      "slug": "ghain",
+      "roman": "Ghain",
+      "urdu": "غ"
+    },
+    {
+      "slug": "fay",
+      "roman": "Fay",
+      "urdu": "ف"
+    },
+    {
+      "slug": "quaaf",
+      "roman": "Quaaf",
+      "urdu": "ق"
+    },
+    {
+      "slug": "kaaf",
+      "roman": "Kaaf",
+      "urdu": "ک"
+    },
+    {
+      "slug": "gaaf",
+      "roman": "Gaaf",
+      "urdu": "گ"
+    },
+    {
+      "slug": "laam",
+      "roman": "Laam",
+      "urdu": "ل"
+    },
+    {
+      "slug": "meem",
+      "roman": "Meem",
+      "urdu": "م"
+    },
+    {
+      "slug": "noon",
+      "roman": "Noon",
+      "urdu": "ن"
+    },
+    {
+      "slug": "vao",
+      "roman": "Vao",
+      "urdu": "و"
+    },
+    {
+      "slug": "hay",
+      "roman": "Hay",
+      "urdu": "ہ"
+    },
+    {
+      "slug": "hamza",
+      "roman": "Hamza",
+      "urdu": "ء"
+    },
+    {
+      "slug": "chhoti-yeh",
+      "roman": "Chhoti yeh",
+      "urdu": "ی"
+    },
+    {
+      "slug": "bari-yeh",
+      "roman": "Bari yeh",
+      "urdu": "ے"
+    }
+  ],
+  "label_order_note": "index i of the output = labels[i] (Urdu alphabetical order)",
+  "dataset": {
+    "name": "Dataset of Pakistan Sign Language (Urdu alphabet hand configurations), Imran et al.",
+    "source_url": "https://data.mendeley.com/datasets/y9svrbh27n/1",
+    "doi": "10.17632/y9svrbh27n.1",
+    "licence": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "paper": "Imran et al., Data in Brief 36 (2021) 107021, doi:10.1016/j.dib.2021.107021",
+    "type": "real images (webcam captures of PSL Urdu-alphabet hand configurations); NOT synthetic"
+  }
+}

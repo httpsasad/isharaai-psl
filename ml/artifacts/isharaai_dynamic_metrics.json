@@ -1,0 +1,552 @@
+{
+  "model": "isharaai_dynamic",
+  "dataset": {
+    "name": "Dynamic Word Level Pakistan Sign Language (PSL) Dataset (SignSpeak FYP, COMSATS University Islamabad, Abbottabad)",
+    "source_url": "https://huggingface.co/datasets/mohibkhansherwani/DynamicWordLevelPakistanSignLanguageDataset",
+    "file": "PakistanSignLanguageDatasetV2.zip",
+    "licence": "Apache License 2.0",
+    "type": "real MediaPipe hand-landmark sequences (60 frames x 126), recorded on laptop/mobile/webcam; NOT synthetic",
+    "kaggle_note": "Also published on Kaggle; Kaggle downloads require an account/API token, so the public HF mirror of the same dataset was used.",
+    "num_samples_used": 6919,
+    "num_classes": 70,
+    "samples_per_class": {
+      "absolutely": 101,
+      "aircrash": 101,
+      "airplane": 103,
+      "all": 103,
+      "also": 101,
+      "arrival": 100,
+      "assalam-o-alaikum": 120,
+      "atm": 100,
+      "bald": 100,
+      "beach": 100,
+      "beak": 100,
+      "bear": 100,
+      "beard": 101,
+      "bed": 100,
+      "bench": 104,
+      "bicycle": 100,
+      "both": 102,
+      "bridge": 101,
+      "bring": 122,
+      "bulb": 101,
+      "cartoon": 100,
+      "chimpanzee": 102,
+      "color_pencils": 100,
+      "come": 33,
+      "cow": 101,
+      "crow": 101,
+      "cupboard": 101,
+      "deer": 100,
+      "doctor": 80,
+      "dog": 103,
+      "donttouch": 102,
+      "door": 104,
+      "elephant": 100,
+      "excuseme": 120,
+      "facelotion": 100,
+      "fan": 101,
+      "garden": 101,
+      "generator": 101,
+      "give": 30,
+      "goodbye": 121,
+      "goodmorning": 101,
+      "have_a_good_day": 102,
+      "hello": 121,
+      "help": 80,
+      "hungry": 80,
+      "ihaveacomplaint": 103,
+      "lifejacket": 100,
+      "mine": 101,
+      "mobile_phone": 102,
+      "nailcutter": 100,
+      "need": 82,
+      "nothing": 121,
+      "peacock": 100,
+      "policecar": 100,
+      "razor": 100,
+      "shampoo": 102,
+      "shower": 101,
+      "sunglasses": 101,
+      "thankyou": 120,
+      "tissue": 100,
+      "toothbrush": 101,
+      "toothpaste": 102,
+      "umbrella": 100,
+      "want": 31,
+      "water": 120,
+      "we": 102,
+      "welldone": 102,
+      "where": 101,
+      "who": 80,
+      "you": 102
+    },
+    "excluded_classes": [
+      "bird",
+      "left_hand",
+      "s",
+      "test2",
+      "test_word"
+    ],
+    "skipped_short_or_bad_samples": 1,
+    "left_hand_present_frame_fraction": 0.28560932011891055,
+    "right_hand_present_frame_fraction": 0.7487846360653526
+  },
+  "split": {
+    "method": "stratified by class, seed=42, 70% train / 15% val / 15% test",
+    "train": 4859,
+    "val": 1030,
+    "test": 1030,
+    "signer_independent": false,
+    "signer_note": "No signer metadata in this dataset; same signers/sessions may appear in train and test, so test accuracy is an upper bound for unseen signers."
+  },
+  "checkpoint_epoch": 27,
+  "best_val_accuracy": 0.9912621359223301,
+  "test": {
+    "accuracy": 0.9893203883495145,
+    "macro_precision": 0.9907866479925304,
+    "macro_recall": 0.989920634920635,
+    "macro_f1": 0.9899262591738122,
+    "num_samples": 1030,
+    "per_class": {
+      "absolutely": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "support": 15
+      },
+      "aircrash": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "airplane": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "all": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "also": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "arrival": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "assalam-o-alaikum": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 18
+      },
+      "atm": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "support": 15
+      },
+      "bald": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "beach": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "beak": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "bear": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "beard": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "bed": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "bench": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1": 0.9411764705882353,
+        "support": 16
+      },
+      "bicycle": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "both": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "bridge": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "bring": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9473684210526315,
+        "support": 18
+      },
+      "bulb": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "cartoon": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "chimpanzee": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "color_pencils": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "come": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      "cow": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "crow": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "cupboard": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "deer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "doctor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      "dog": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.967741935483871,
+        "support": 15
+      },
+      "donttouch": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.967741935483871,
+        "support": 15
+      },
+      "door": {
+        "precision": 0.9411764705882353,
+        "recall": 1.0,
+        "f1": 0.9696969696969697,
+        "support": 16
+      },
+      "elephant": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.967741935483871,
+        "support": 15
+      },
+      "excuseme": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 18
+      },
+      "facelotion": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "fan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "garden": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.967741935483871,
+        "support": 15
+      },
+      "generator": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "give": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "goodbye": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 18
+      },
+      "goodmorning": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "have_a_good_day": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "support": 15
+      },
+      "hello": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 18
+      },
+      "help": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1": 0.9565217391304348,
+        "support": 12
+      },
+      "hungry": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      "ihaveacomplaint": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "support": 15
+      },
+      "lifejacket": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.967741935483871,
+        "support": 15
+      },
+      "mine": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "mobile_phone": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "nailcutter": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "need": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      "nothing": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091,
+        "support": 18
+      },
+      "peacock": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "support": 15
+      },
+      "policecar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "razor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "shampoo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "shower": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "sunglasses": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "thankyou": {
+        "precision": 1.0,
+        "recall": 0.9444444444444444,
+        "f1": 0.9714285714285714,
+        "support": 18
+      },
+      "tissue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "toothbrush": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "toothpaste": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "umbrella": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "want": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      "water": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 18
+      },
+      "we": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.967741935483871,
+        "support": 15
+      },
+      "welldone": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      },
+      "where": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "support": 15
+      },
+      "who": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      "you": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 15
+      }
+    }
+  },
+  "onnx_verification": {
+    "onnx_input_shape": [
+      "batch",
+      30,
+      126
+    ],
+    "onnx_output_shape": [
+      1,
+      70
+    ],
+    "argmax_match": true,
+    "max_abs_logit_diff": 9.5367431640625e-07
+  },
+  "honest_limits": [
+    "Not signer-independent (no signer metadata).",
+    "Community/FYP-collected dataset; label quality and signer diversity are as published by its authors.",
+    "Vocabulary is the dataset's 70 word classes, not the 50-sign contract list in labels.json (overlap is partial)."
+  ]
+}

@@ -1,0 +1,39 @@
+name: isharaai
+description: "IsharaAI — Pakistan Sign Language recognition & learning (FYP mobile client)."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  # Verify against the Flutter SDK you install (flutter --version).
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # NOTE: version pins below were chosen as recent-stable at authoring time
+  # and were NOT resolved/compiled in the authoring VM (no Flutter SDK there).
+  # Run `flutter pub get` and adjust if pub reports a conflict — in
+  # particular tflite_flutter and camera move quickly across Flutter releases.
+  http: ^1.2.2
+  provider: ^6.1.2
+  camera: ^0.11.0+2
+  image_picker: ^1.1.2 # photo snapshot/gallery for alphabet recognition
+  tflite_flutter: ^0.11.0
+  flutter_tts: ^4.2.0
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/signs.json
+    # The exported alphabet model (isharaai_alphabet.tflite) is dropped into this folder
+    # after training/export; see assets/models/README.md. The folder is
+    # declared now so adding the file needs no pubspec change.
+    - assets/models/

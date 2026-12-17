@@ -1,0 +1,15 @@
+# IsharaAI backend — runtime + test dependencies (pinned, Python 3.12)
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+SQLAlchemy==2.0.36
+pydantic==2.10.4
+PyJWT==2.10.1
+numpy==2.2.0
+Pillow==11.0.0
+python-multipart==0.0.20
+# Optional at runtime: recognizer falls back honestly if this is unavailable
+# or no ONNX artifact exists. Kept in requirements for real demo inference.
+onnxruntime==1.20.1
+# Test-only (FastAPI TestClient needs httpx)
+httpx==0.28.1
+pytest==8.3.4

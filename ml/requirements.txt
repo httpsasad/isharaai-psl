@@ -1,0 +1,13 @@
+# IsharaAI ML pipeline (CPU). Python 3.12.
+# Training/evaluation/export:
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+scikit-learn>=1.4
+Pillow>=10.0
+onnx>=1.16
+onnxruntime>=1.17
+pytest>=8.0
+# Landmark extraction only (optional; see README MediaPipe note --
+# the 1.x line is Tasks-only, 0.10.x provides mp.solutions.hands):
+# mediapipe==0.10.21

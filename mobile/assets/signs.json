@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "hello",
+    "english": "Hello",
+    "roman_urdu": "Assalam o Alaikum",
+    "category": "greetings"
+  },
+  {
+    "slug": "thank-you",
+    "english": "Thank you",
+    "roman_urdu": "Shukriya",
+    "category": "greetings"
+  },
+  {
+    "slug": "please",
+    "english": "Please",
+    "roman_urdu": "Meherbani",
+    "category": "greetings"
+  },
+  {
+    "slug": "sorry",
+    "english": "Sorry",
+    "roman_urdu": "Muazrat",
+    "category": "greetings"
+  },
+  {
+    "slug": "yes",
+    "english": "Yes",
+    "roman_urdu": "Haan",
+    "category": "greetings"
+  },
+  {
+    "slug": "no",
+    "english": "No",
+    "roman_urdu": "Nahi",
+    "category": "greetings"
+  },
+  {
+    "slug": "goodbye",
+    "english": "Goodbye",
+    "roman_urdu": "Allah Hafiz",
+    "category": "greetings"
+  },
+  {
+    "slug": "welcome",
+    "english": "Welcome",
+    "roman_urdu": "Khush Aamdeed",
+    "category": "greetings"
+  },
+  {
+    "slug": "mother",
+    "english": "Mother",
+    "roman_urdu": "Ammi",
+    "category": "family"
+  },
+  {
+    "slug": "father",
+    "english": "Father",
+    "roman_urdu": "Abu",
+    "category": "family"
+  },
+  {
+    "slug": "brother",
+    "english": "Brother",
+    "roman_urdu": "Bhai",
+    "category": "family"
+  },
+  {
+    "slug": "sister",
+    "english": "Sister",
+    "roman_urdu": "Behan",
+    "category": "family"
+  },
+  {
+    "slug": "friend",
+    "english": "Friend",
+    "roman_urdu": "Dost",
+    "category": "family"
+  },
+  {
+    "slug": "baby",
+    "english": "Baby",
+    "roman_urdu": "Bachcha",
+    "category": "family"
+  },
+  {
+    "slug": "water",
+    "english": "Water",
+    "roman_urdu": "Pani",
+    "category": "food"
+  },
+  {
+    "slug": "food",
+    "english": "Food",
+    "roman_urdu": "Khana",
+    "category": "food"
+  },
+  {
+    "slug": "tea",
+    "english": "Tea",
+    "roman_urdu": "Chai",
+    "category": "food"
+  },
+  {
+    "slug": "hungry",
+    "english": "Hungry",
+    "roman_urdu": "Bhook lagi hai",
+    "category": "food"
+  },
+  {
+    "slug": "thirsty",
+    "english": "Thirsty",
+    "roman_urdu": "Pyaas lagi hai",
+    "category": "food"
+  },
+  {
+    "slug": "home",
+    "english": "Home",
+    "roman_urdu": "Ghar",
+    "category": "daily"
+  },
+  {
+    "slug": "school",
+    "english": "School",
+    "roman_urdu": "School",
+    "category": "daily"
+  },
+  {
+    "slug": "work",
+    "english": "Work",
+    "roman_urdu": "Kaam",
+    "category": "daily"
+  },
+  {
+    "slug": "money",
+    "english": "Money",
+    "roman_urdu": "Paisay",
+    "category": "daily"
+  },
+  {
+    "slug": "phone",
+    "english": "Phone",
+    "roman_urdu": "Phone",
+    "category": "daily"
+  },
+  {
+    "slug": "book",
+    "english": "Book",
+    "roman_urdu": "Kitaab",
+    "category": "daily"
+  },
+  {
+    "slug": "time",
+    "english": "Time",
+    "roman_urdu": "Waqt",
+    "category": "daily"
+  },
+  {
+    "slug": "today",
+    "english": "Today",
+    "roman_urdu": "Aaj",
+    "category": "daily"
+  },
+  {
+    "slug": "tomorrow",
+    "english": "Tomorrow",
+    "roman_urdu": "Kal",
+    "category": "daily"
+  },
+  {
+    "slug": "happy",
+    "english": "Happy",
+    "roman_urdu": "Khush",
+    "category": "feelings"
+  },
+  {
+    "slug": "sad",
+    "english": "Sad",
+    "roman_urdu": "Udaas",
+    "category": "feelings"
+  },
+  {
+    "slug": "pain",
+    "english": "Pain",
+    "roman_urdu": "Dard",
+    "category": "feelings"
+  },
+  {
+    "slug": "sick",
+    "english": "Sick",
+    "roman_urdu": "Bemaar",
+    "category": "feelings"
+  },
+  {
+    "slug": "tired",
+    "english": "Tired",
+    "roman_urdu": "Thaka hua",
+    "category": "feelings"
+  },
+  {
+    "slug": "good",
+    "english": "Good",
+    "roman_urdu": "Achha",
+    "category": "feelings"
+  },
+  {
+    "slug": "bad",
+    "english": "Bad",
+    "roman_urdu": "Bura",
+    "category": "feelings"
+  },
+  {
+    "slug": "help",
+    "english": "Help",
+    "roman_urdu": "Madad",
+    "category": "emergency"
+  },
+  {
+    "slug": "hospital",
+    "english": "Hospital",
+    "roman_urdu": "Aspataal",
+    "category": "emergency"
+  },
+  {
+    "slug": "doctor",
+    "english": "Doctor",
+    "roman_urdu": "Doctor",
+    "category": "emergency"
+  },
+  {
+    "slug": "police",
+    "english": "Police",
+    "roman_urdu": "Police",
+    "category": "emergency"
+  },
+  {
+    "slug": "danger",
+    "english": "Danger",
+    "roman_urdu": "Khatra",
+    "category": "emergency"
+  },
+  {
+    "slug": "stop",
+    "english": "Stop",
+    "roman_urdu": "Ruko",
+    "category": "emergency"
+  },
+  {
+    "slug": "emergency",
+    "english": "Emergency",
+    "roman_urdu": "Hangami surat",
+    "category": "emergency"
+  },
+  {
+    "slug": "one",
+    "english": "One",
+    "roman_urdu": "Aik",
+    "category": "numbers"
+  },
+  {
+    "slug": "two",
+    "english": "Two",
+    "roman_urdu": "Do",
+    "category": "numbers"
+  },
+  {
+    "slug": "three",
+    "english": "Three",
+    "roman_urdu": "Teen",
+    "category": "numbers"
+  },
+  {
+    "slug": "come",
+    "english": "Come",
+    "roman_urdu": "Aao",
+    "category": "actions"
+  },
+  {
+    "slug": "go",
+    "english": "Go",
+    "roman_urdu": "Jao",
+    "category": "actions"
+  },
+  {
+    "slug": "sit",
+    "english": "Sit",
+    "roman_urdu": "Baitho",
+    "category": "actions"
+  },
+  {
+    "slug": "stand",
+    "english": "Stand",
+    "roman_urdu": "Kharray ho",
+    "category": "actions"
+  },
+  {
+    "slug": "wait",
+    "english": "Wait",
+    "roman_urdu": "Intezaar karo",
+    "category": "actions"
+  }
+]

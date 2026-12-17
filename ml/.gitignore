@@ -1,0 +1,13 @@
+# Datasets are downloaded, never committed (see README for sources)
+data/
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Large model weights stay local; ONNX artifacts are the deliverable.
+# (Alphabet/dynamic .pt checkpoints are small, but keep them out of git
+#  by default to avoid binary churn -- remove this line if wanted.)
+artifacts/*.pt
+*.zip
