@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Students | M Asad Akram (F23BSEEN1M01107), Hunain Rafique (F23BSEEN1M01104) |
+| Students | M Asad Akram, Hunain Rafique |
 | Supervisor | Mam Ishrat Hayyat |
 
 IsharaAI helps deaf users and learners communicate in **Pakistan Sign Language**:
@@ -86,6 +86,8 @@ docker build -t isharaai . && docker run -p 8000:8000 isharaai
 
 Demo accounts (seeded): `demo@isharaai.pk / Demo123!` ·
 `admin@isharaai.pk / Admin123!`
+
+> ⚠️ **Local/demo only:** these seeded demo/admin accounts are for local/demo use only — change or disable them before deploying.
 
 ## API (selected)
 
