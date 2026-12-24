@@ -47,6 +47,14 @@ emergency phrases with Urdu/English text and speech output.
 ![Alphabet confusion matrix](screenshots/alphabet-confusion-matrix.png)
 ![Dynamic confusion matrix](screenshots/dynamic-confusion-matrix.png)
 
+## Screenshots
+
+![Recognize a PSL alphabet sign from a photo](screenshots/01-recognize.png)
+![Learn PSL signs by category, with lessons and quizzes](screenshots/02-learn-signs.png)
+![Phrase builder](screenshots/03-phrase-builder.png)
+![Emergency phrases with one-tap speech](screenshots/04-emergency-phrases.png)
+![Dynamic word signs — labelled demo sequences (pipeline test)](screenshots/05-recognize-dynamic-demo.png)
+
 ## Features
 
 - **Recognize (photo):** upload a photo or take a webcam snapshot → predicted
